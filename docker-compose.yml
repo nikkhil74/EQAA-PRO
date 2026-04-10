@@ -1,0 +1,25 @@
+version: "3.8"
+
+services:
+  dashboard:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./instance:/app/instance
+    command: >
+      python -m streamlit run app.py
+      --server.headless true
+      --server.port 8501
+      --server.address 0.0.0.0
+
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./instance:/app/instance
+    command: >
+      python -m uvicorn api:app
+      --host 0.0.0.0
+      --port 8000

@@ -1,0 +1,115 @@
+# ============================================================
+#  EQAA Pro — .gitignore
+# ============================================================
+
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+MANIFEST
+
+# ── Virtual Environment ──────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# ── Jupyter / IPython ────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Streamlit ────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Database / SQLite ────────────────────────────────────────
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# ── ML Model Artifacts ───────────────────────────────────────
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.npy
+*.npz
+saved_models/
+checkpoints/
+
+# ── Data Files ───────────────────────────────────────────────
+*.csv
+*.parquet
+*.feather
+*.json
+!requirements.txt
+!docker-compose.yml
+
+# ── Logs & Cache ─────────────────────────────────────────────
+*.log
+*.cache
+.cache/
+logs/
+*.out
+
+# ── Docker ───────────────────────────────────────────────────
+# (Dockerfile and docker-compose.yml are tracked)
+.docker/
+
+# ── OS / IDE ─────────────────────────────────────────────────
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+
+# ── Antigravity / AI tooling ─────────────────────────────────
+.qoder/
+.gemini/
+
+# ── Miscellaneous ────────────────────────────────────────────
+*.bak
+*.swp
+*.tmp
+*.orig
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
